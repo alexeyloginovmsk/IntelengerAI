@@ -10,6 +10,10 @@ app.permanent_session_lifetime = timedelta(days=365)
 
 
 
+from endpoints.accounts import *
+
+
+
 
 
 if __name__ == "__main__":
