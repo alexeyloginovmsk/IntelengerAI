@@ -2,3 +2,5 @@
 .venv
 venv
 .venv/
+local_test
+.DS_Store

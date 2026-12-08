@@ -11,7 +11,7 @@ app.permanent_session_lifetime = timedelta(days=365)
 
 
 from endpoints.accounts import *
-
+from endpoints.ai_client import ask_ai
 
 
 
